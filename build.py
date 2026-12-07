@@ -52,7 +52,7 @@ def page(title, content, depth):
 <body>
 <header class="site">
   <a class="brand" href="{up}">{SITE_TITLE}</a>
-  <nav><a href="{up}">Posts</a><a href="https://photos.jtmaui.com">Photos</a><a href="{up}about/">About</a></nav>
+  <nav><a href="{up}">Posts</a><a href="https://jtmaui.smugmug.com/0-SHARED/Japan-26/n-vKzN9x">Japan Photos</a><a href="{up}about/">About</a></nav>
 </header>
 <main>
 {content}
