@@ -11,11 +11,20 @@ Before anything else, a few things I learned (or re-learned) today:
 
 **2. Change money when you can.** If the rate is bad, just change a little until you find someplace with a good rate. If the exchange machine wasn't right across from Oi, I'm not sure where I would have gotten the cash to shop. Only 2 vendors I bought from took cards there.
 
-**3. Pay attention to the trains and departure times!** I thought I learned this lesson last trip, but I guess not....... I got on the wrong train and was headed to the airport instead of Oi, and had to backtrack 3 stops. Pretty crappy feeling watching your stop whiz by on Google Maps.....
+**3. Pay attention to the trains and departure times!** I thought I learned this lesson last trip, but I guess not....... I got on the wrong train and was headed to the airport instead of Oi. My stop, Tachiaigawa, whizzed right by, and I rode all the way to [Keikyu Kamata](https://maps.google.com/?q=Keikyu+Kamata+Station+Tokyo), where the airport line splits off, before I could turn around and backtrack 5 stops. Pretty crappy feeling watching your stop whiz by on Google Maps.....
+
+## Day 2 by the numbers
+
+- **16,021 steps**, 7.89 miles and 510 calories
+- About 5 hours at the Oi flea market and the shops across the street
+- About 24 miles on trains
+- A 1.8-mile walk back from Oi to [Aomono-yokocho Station](https://maps.google.com/?q=Aomono-yokocho+Station+Shinagawa+Tokyo) ([see the route](https://www.google.com/maps/dir/?api=1&origin=Oi+Racecourse+Tokyo&destination=Aomono-yokocho+Station+Tokyo&travelmode=walking))
+
+![Samsung Health: 16,021 steps on Dec 12](../../images/2026-12-12-steps.jpg)
 
 ## Walking to Oi Racetrack
 
-After getting back on the right train, the walk from the station took me through some quiet neighborhood streets and a little shopping street.
+After getting back on the right train, I got off at [Tachiaigawa Station](https://maps.google.com/?q=Tachiaigawa+Station+Shinagawa+Tokyo) and walked about 15 minutes to the racetrack, through some quiet neighborhood streets and a little shopping street ([see the route](https://www.google.com/maps/dir/?api=1&origin=Tachiaigawa+Station+Tokyo&destination=Oi+Racecourse+Tokyo&travelmode=walking)).
 
 ![Walking to Oi Racetrack](../../images/2026-12-12-walk-to-oi-1.jpg)
 
@@ -171,7 +180,7 @@ A snack on the way to the train station, from a Lawson.
 
 ![Snack](../../images/2026-12-12-snack-3.jpg)
 
-Walking to the train station, crossing a river. It looks like the [Katsushima Canal](https://maps.google.com/?q=Katsushima+Canal+Shinagawa+Tokyo), with flower beds planted all along the banks.
+Walking to the train station, crossing a river: the [Katsushima Canal](https://maps.google.com/?q=Katsushima+Canal+Shinagawa+Tokyo), with flower beds planted all along the banks. It was close to an hour on foot to [Aomono-yokocho Station](https://maps.google.com/?q=Aomono-yokocho+Station+Shinagawa+Tokyo), then back to the hotel to drop off my flea market finds.
 
 ![Crossing a river](../../images/2026-12-12-river-1.jpg)
 
